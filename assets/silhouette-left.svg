@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 600" preserveAspectRatio="xMinYMax meet" aria-hidden="true">
+  <!-- Face profile facing right (left-edge silhouette) -->
+  <path fill="#FFFFFF" opacity="0.94" d="
+    M0 600 L0 0 L240 0 L240 80
+    C 232 78, 222 86, 218 102
+    C 214 122, 224 138, 220 156
+    C 216 176, 198 184, 188 198
+    C 180 208, 184 222, 192 232
+    C 200 240, 208 246, 206 256
+    C 204 266, 192 270, 188 282
+    C 186 292, 196 300, 196 312
+    C 196 326, 184 332, 178 348
+    C 172 366, 178 386, 186 406
+    C 196 432, 196 462, 188 488
+    C 180 514, 168 540, 158 562
+    C 150 580, 144 590, 140 600
+    Z" />
+  <!-- Inner ear hint -->
+  <circle cx="190" cy="220" r="4" fill="#1B3FB5" opacity="0.35"/>
+</svg>

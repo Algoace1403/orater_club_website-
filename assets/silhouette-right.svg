@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 600" preserveAspectRatio="xMaxYMax meet" aria-hidden="true">
+  <!-- Face profile facing left (right-edge silhouette) -->
+  <path fill="#FFFFFF" opacity="0.94" d="
+    M240 600 L240 0 L0 0 L0 80
+    C 8 78, 18 86, 22 102
+    C 26 122, 16 138, 20 156
+    C 24 176, 42 184, 52 198
+    C 60 208, 56 222, 48 232
+    C 40 240, 32 246, 34 256
+    C 36 266, 48 270, 52 282
+    C 54 292, 44 300, 44 312
+    C 44 326, 56 332, 62 348
+    C 68 366, 62 386, 54 406
+    C 44 432, 44 462, 52 488
+    C 60 514, 72 540, 82 562
+    C 90 580, 96 590, 100 600
+    Z" />
+  <circle cx="50" cy="220" r="4" fill="#1B3FB5" opacity="0.35"/>
+</svg>

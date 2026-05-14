@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80" role="img" aria-label="Scaler School of Technology">
+  <!-- Shield body: heraldic with rounded top corners, V-point bottom -->
+  <path d="M14 6 H66 A4 4 0 0 1 70 10 V36 Q70 58 40 76 Q10 58 10 36 V10 A4 4 0 0 1 14 6 Z"
+        fill="#0041CA"
+        stroke="#FFFFFF"
+        stroke-width="2.5"
+        stroke-linejoin="round"/>
+
+  <!-- 3D isometric rounded-cube silhouette
+       Front face: (24,32) to (46,54) — 22 wide × 22 tall
+       Back offset: (+9, -9) → Back face: (33,23) to (55,45)
+       Visible silhouette CCW from front-bottom-left -->
+  <path d="M 26 54
+           A 2 2 0 0 1 24 52
+           L 24 34
+           A 2 2 0 0 1 26 32
+           L 33 25
+           A 2 2 0 0 1 35 23
+           L 53 23
+           A 2 2 0 0 1 55 25
+           L 55 43
+           A 2 2 0 0 1 53 45
+           L 46 52
+           A 2 2 0 0 1 44 54
+           Z"
+        fill="#0041CA"
+        stroke="#FFFFFF"
+        stroke-width="2.3"
+        stroke-linejoin="round"/>
+
+  <!-- Front face inner edges + top-right depth line -->
+  <path d="M 24 32 H 46 V 54 M 46 32 L 53 25"
+        fill="none"
+        stroke="#FFFFFF"
+        stroke-width="2.3"
+        stroke-linecap="round"
+        stroke-linejoin="round"/>
+
+  <!-- Solid accent square inside front face's lower-left -->
+  <rect x="27" y="48" width="6" height="6" rx="1" fill="#FFFFFF"/>
+</svg>
